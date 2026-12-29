@@ -16,7 +16,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
-        "https://aria-ai-voice-support-agent.vercel.app",
+        "https://aria-voice-agent-aura.vercel.app"
     ],
     allow_credentials=True,
     allow_methods=["*"],
